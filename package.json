@@ -1,0 +1,15 @@
+{
+  "name": "ethical-tech-game-cutting-room",
+  "version": "0.4.0",
+  "private": true,
+  "description": "Local review and reproducible viewport edits for game footage",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "desk": "node tools/cut.mjs desk",
+    "proof": "node tools/cut.mjs proof",
+    "render": "node tools/cut.mjs render",
+    "master": "node tools/master.mjs",
+    "feature": "node tools/feature.mjs",
+    "test": "node --test"
+  }
+}

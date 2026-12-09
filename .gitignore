@@ -1,0 +1,14 @@
+# Originals, classroom audio/transcripts, proofs, and human review files stay local.
+*.mp4
+*.m4a
+*.wav
+*.f32
+*.mov
+*.webm
+*.vtt
+*.srt
+*.review.json
+delivery/
+.work/
+.cut-master-*/
+node_modules/
