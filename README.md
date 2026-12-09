@@ -1,5 +1,9 @@
 # Ethical Tech Game Summit | Cutting Room
 
+**[Download the approved full feature from the v0.4.0 GitHub Release](https://github.com/Ethical-Tech-CoLab/ethical-tech-game-summit/releases/tag/v0.4.0)** (repository access required). The 1:34:25 MP4 exceeds GitHub's 2 GiB limit per asset. Download both parts; the release notes give reassembly instructions and the SHA-256 of the original master. The parts are not two separate films.
+
+The `delivery` links below are for a **local production checkout**. Raw recordings, transcripts, approval files, review desks and intermediate renders are not included in Git or the release.
+
 There are **two different edits**, not two encodes of the same film:
 
 - **[Final Game Summit feature — 1:34:25](./delivery/summit-feature/final/summit-feature.mp4)** · [Chapter player](./delivery/summit-feature/final/screening.html) · [Approved feature desk](./delivery/summit-feature/final/review.html). All 29 chapters from the 2:09:00 Zoom source were approved. The final preserves the reviewed picture and *Signal in the Fog* soundtrack without re-encoding.
