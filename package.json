@@ -10,6 +10,7 @@
     "render": "node tools/cut.mjs render",
     "master": "node tools/master.mjs",
     "feature": "node tools/feature.mjs",
+    "showcase:build": "node tools/showcase.mjs",
     "test": "node --test"
   }
 }

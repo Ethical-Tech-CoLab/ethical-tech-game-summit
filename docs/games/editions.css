@@ -1,0 +1,175 @@
+:root[data-persona="child"] {
+  --ground: #201339; --surface: #2e204b; --paper: #fff5dd; --muted: #d7cee8;
+  --line: #65527c; --lens: #ffda67;
+}
+:root[data-persona="ngo"] {
+  color-scheme: light;
+  --ground: #f5f2e8; --surface: #fffdf6; --paper: #1d312a; --muted: #465e51;
+  --line: #b6c4b5; --lens: #195c4b;
+}
+:root[data-persona="academic"] {
+  color-scheme: light;
+  --ground: #f7f5fa; --surface: #fff; --paper: #292338; --muted: #595365;
+  --line: #ccc5d7; --lens: #584276;
+}
+:root[data-persona="trade"] {
+  color-scheme: light;
+  --ground: #f6f8fa; --surface: #fff; --paper: #192f42; --muted: #465a6a;
+  --line: #c1cdd5; --lens: #204e70;
+}
+:root { --lime: var(--lens); }
+body { background: var(--ground); }
+.masthead { background: #120c1a; color: #f3eefb; border-color: #4a355e; }
+.masthead .brand small { color: #c1b6cf; }
+.masthead a:hover { color: #c8f04b; }
+.masthead :focus-visible { outline-color: #c8f04b; }
+.edition-deck { margin: .55rem 0 1rem; text-wrap: balance; font-size: clamp(1.3rem, 2.4vw, 2rem); line-height: 1.24; }
+.edition-launch {
+  display: inline-flex; gap: .8rem; align-items: center; justify-content: space-between;
+  min-height: 2.8rem; padding: .65rem 1rem; margin-top: .75rem; background: var(--lens); color: var(--ground);
+  font: 700 .875rem/1.5 var(--mono); text-decoration: none;
+}
+.edition-launch:hover { color: var(--ground); text-decoration: underline; }
+.lens-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.5rem; margin: 0; padding-block: 1.15rem; }
+.lens-options { margin: 0; }
+.lens-options a { border-color: var(--muted); min-height: 2.75rem; }
+.lens-options a:hover { text-decoration: underline; }
+.issue-line { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1rem; padding-block: .6rem; font: 700 .77rem/1.5 var(--mono); }
+.sharing-note { color: var(--muted); font-size: .94rem; }
+.collection { padding-top: 2rem; }
+.footer .divider { color: var(--muted); }
+
+/* Map Quest: a cartridge cover, an illustrated world map and three checkpoints. */
+[data-persona="child"] body {
+  background: radial-gradient(ellipse at 87% 14rem, #412958, transparent 30rem),
+    radial-gradient(#4b385e 1px, transparent 1px) 0 0 / 18px 18px, var(--ground);
+}
+.quest-hero { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(2rem, 5vw, 5rem); align-items: center; padding-block: clamp(2rem, 5vw, 4.5rem); }
+.quest-tag { display: inline-block; padding: .35rem .7rem; background: #402955; border-left: .3rem solid #66dbce; color: #c6fff7; }
+.quest-hero h1 { margin: 1.15rem 0 .65rem; color: var(--lens); font-size: clamp(4.3rem, 10.5vw, 9.5rem); text-shadow: .035em .035em #a24880, .065em .065em #110c21; }
+.quest-hero h1 span { color: #67dfd0; }
+.quest-hero .edition-deck { font-weight: 750; }
+.quest-hero p:not([class]) { max-width: 48ch; }
+.game-pick { padding: .15rem 0 .15rem 1rem; border-left: .25rem solid #67dfd0; }
+.game-pick .eyebrow { color: #9af4e9; }
+.game-pick h2 { margin: .2rem 0; font-size: 2.1rem; }
+.quest-hero .edition-launch { margin-top: 1.1rem; border: 2px solid #fff1ba; border-radius: .2rem; box-shadow: .25rem .25rem #b26644; }
+.world-map { min-width: 0; margin: 0 .4rem .4rem 0; border: 3px solid #8a71b0; background: #332447; box-shadow: .45rem .45rem #110c21; }
+.world-map figcaption, .world-map p { margin: 0; padding: .65rem 1rem; }
+.world-map figcaption { display: flex; align-items: center; justify-content: space-between; gap: .5rem; color: #a7f1e8; font: 700 .8rem/1.4 var(--mono); text-transform: uppercase; }
+.world-map figcaption span { color: var(--lens); }
+.world-map img { display: block; width: 100%; height: auto; border-block: 2px solid #8a71b0; }
+.world-map p { font-size: .95rem; }
+.quest-log { background: #2c2042; border: 2px solid #66517a; padding: clamp(1rem, 3vw, 2rem); margin-bottom: 1.7rem; }
+.quest-log .eyebrow { color: #9af4e9; }
+.quest-log h2 { font-size: 2.8rem; margin: .4rem 0 .8rem; }
+.checkpoints { counter-reset: step; list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.5rem; margin: 0; }
+.checkpoints li { position: relative; counter-increment: step; padding-left: 2.6rem; }
+.checkpoints li::before { content: counter(step); position: absolute; left: 0; top: .1rem; display: grid; place-items: center; width: 1.9rem; height: 1.9rem; background: var(--lens); color: #241730; box-shadow: 3px 3px #935c47; font: 700 1rem var(--mono); }
+.checkpoints b { display: block; color: #fff1ba; }
+.quest-log .sharing-note { margin: 1.15rem 0 0; padding-top: .8rem; border-top: 1px dashed var(--line); }
+[data-persona="child"] .card { border: 2px solid #745d90; border-radius: .75rem; box-shadow: .2rem .2rem #100b1b; }
+[data-persona="child"] .poster { border-bottom: 2px solid #745d90; }
+
+/* Witness Desk: a field dispatch with a separate intake slip. */
+.dispatch { margin-top: 1.6rem; }
+.dispatch .issue-line { border-top: .3rem solid var(--lens); border-bottom: 1px solid var(--lens); color: var(--lens); }
+.dispatch-spread { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(1.5rem, 5vw, 4.5rem); align-items: center; padding-block: clamp(1.5rem, 4vw, 3.2rem); }
+.dispatch-spread > header > p:last-child { max-width: 51ch; }
+.dispatch h1, .field-notes h2, [data-persona="ngo"] .section-heading h2 { font-family: Georgia, serif; font-weight: 700; letter-spacing: -.05em; }
+.dispatch h1 { font-size: clamp(3rem, 6.8vw, 5.8rem); line-height: .96; }
+.dispatch .edition-deck { font-family: Georgia, serif; font-style: italic; color: var(--lens); }
+.intake-slip { background: var(--surface); padding: clamp(1rem, 2.6vw, 2rem); border: 1px solid var(--line); border-top: .5rem solid #92baaa; box-shadow: .3rem .3rem #e0e5d8; }
+.intake-slip .eyebrow { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; justify-content: space-between; color: var(--lens); }
+.intake-slip .eyebrow span { border: 1px solid var(--lens); padding: .12rem .45rem; letter-spacing: .03em; }
+.intake-slip h2 { margin: .8rem 0 .3rem; font: 700 clamp(1.55rem, 3vw, 2.3rem)/1.12 Georgia, serif; }
+.intake-slip dl, .memo dl { display: grid; grid-template-columns: auto 1fr; column-gap: 1rem; }
+.intake-slip dt, .intake-slip dd, .memo dt, .memo dd { margin: 0; padding: .5rem 0; border-top: 1px solid var(--line); }
+.intake-slip dt, .memo dt { font-weight: 700; }
+.intake-slip .edition-launch { margin: 0; }
+.field-notes { display: grid; grid-template-columns: 1fr 2fr; gap: 1.2rem; margin-bottom: 2.2rem; padding: 1.35rem; background: #e6ede1; border-left: 4px solid var(--lens); }
+.field-notes h2 { margin-top: .4rem; font-size: 2.25rem; }
+.field-notes ol { margin: 0; padding-left: 1.35rem; }
+.field-notes li { padding-left: .3rem; }
+.field-notes li + li { margin-top: .55rem; }
+.field-notes li::marker { color: var(--lens); font-family: var(--mono); }
+[data-persona="ngo"] .shelf, [data-persona="academic"] .shelf { grid-template-columns: repeat(2,minmax(0,1fr)); }
+[data-persona="ngo"] .card { border-radius: 0; border-top: 3px solid var(--lens); }
+[data-persona="ngo"] .poster { --poster: #e6ede1; color: var(--lens); height: 3.2rem; }
+[data-persona="ngo"] .poster svg { height: 2.9rem; width: 4.5rem; }
+[data-persona="ngo"] .figure-no b, [data-persona="academic"] .figure-no b { display: inline; margin-left: .5rem; font: 700 .95rem var(--mono); }
+[data-persona="ngo"] .card h3 { font: 700 1.65rem/1.1 Georgia, serif; }
+
+/* Model Lab: an article abstract, a teaching specimen and a seminar protocol. */
+.seminar { margin-top: 1.6rem; }
+.seminar .issue-line { border-block: 1px solid var(--lens); color: var(--lens); }
+.paper-title { text-align: center; padding: clamp(1.7rem, 3.3vw, 3rem) 0 1.4rem; }
+.paper-title h1, .abstract h2, .protocol h2, .protocol h3, [data-persona="academic"] .section-heading h2, [data-persona="academic"] .card h3 { font-family: Georgia, serif; font-weight: 400; }
+.paper-title h1 { margin: .65rem 0; font-size: clamp(3.35rem, 7.6vw, 6.5rem); line-height: 1; letter-spacing: -.05em; }
+.paper-title .edition-deck { margin-inline: auto; font: italic clamp(1.3rem, 2.5vw, 2rem)/1.3 Georgia, serif; color: var(--lens); }
+.abstract { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(1.5rem, 4vw, 4rem); align-items: start; border-top: 1px solid var(--line); padding-block: 1.4rem; }
+.abstract > div { max-width: 62ch; }
+.abstract > div > p { font: 1.14rem/1.65 Georgia, serif; }
+.abstract h2 { font-size: 1.7rem; }
+.specimen { padding: 1.2rem 1.4rem; background: #ece7f4; border-left: 3px solid var(--lens); }
+.specimen h2 { margin: .45rem 0; }
+.specimen p:not(.eyebrow) { margin: .65rem 0 0; }
+.protocol { margin: .5rem 0 1.8rem; padding-block: 1.3rem; border-block: 3px double var(--lens); }
+.protocol h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); margin: .4rem 0 1rem; }
+.protocol ol { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); padding: 0; margin: 0; list-style: none; }
+.protocol li { padding-right: 1.1rem; }
+.protocol li + li { border-left: 1px solid var(--line); padding-left: 1.1rem; }
+.protocol li span { color: var(--lens); font: .78rem var(--mono); }
+.protocol h3 { font-size: 1.45rem; margin: .5rem 0; }
+.protocol li p { margin: 0; }
+[data-persona="academic"] .card { border: 0; border-top: 2px solid var(--lens); border-radius: 0; }
+[data-persona="academic"] .poster { background: transparent; color: var(--lens); padding: .7rem 1.2rem 0; border: 0; }
+[data-persona="academic"] .poster svg { display: none; }
+[data-persona="academic"] .card h3 { font-size: 1.8rem; }
+
+/* Risk Exchange: an executive brief and a compact exercise register. */
+.trade-brief { margin-top: clamp(1.25rem, 2.6vw, 2.3rem); }
+.briefing-cover { padding: clamp(1.2rem, 3.2vw, 2.7rem); background: #142f49; color: #fff; border-left: .4rem solid #779da9; }
+.briefing-cover .eyebrow, .briefing-date { color: #c6dce7; }
+.briefing-cover h1, .decision-sheet h2, .memo h2, [data-persona="trade"] .section-heading h2, [data-persona="trade"] .card h3 { font-family: system-ui, sans-serif; font-weight: 650; letter-spacing: -.035em; }
+.briefing-cover h1 { margin: .7rem 0; font-size: clamp(2.75rem, 6.5vw, 5.2rem); line-height: 1.05; }
+.briefing-cover .edition-deck { max-width: 43ch; font-size: clamp(1.15rem, 2.2vw, 1.65rem); }
+.briefing-date { margin-bottom: 0; font: .78rem var(--mono); }
+.decision-sheet { display: grid; grid-template-columns: 1fr 1.9fr; gap: 1.5rem; padding: clamp(1.2rem, 3vw, 2.3rem); background: var(--surface); border: 1px solid var(--line); }
+.decision-sheet h2 { margin: .45rem 0 .3rem; font-size: clamp(1.65rem, 3.5vw, 2.4rem); }
+.mandate p { margin: 0 0 .55rem; }
+.memo { margin-block: 1.4rem; padding: 1rem 0; display: grid; grid-template-columns: 1fr 1.9fr; gap: .4rem 1.5rem; }
+.memo h2 { font-size: 1.65rem; margin-top: .45rem; }
+.memo dl { margin: 0; }
+.memo dt { color: var(--lens); }
+.memo .sharing-note { grid-column: 2; margin: .2rem 0 0; }
+[data-persona="trade"] .section-heading h2 { font-size: clamp(2rem, 3.5vw, 2.8rem); }
+[data-persona="trade"] .shelf { grid-template-columns: 1fr; gap: 0; border-top: 2px solid var(--lens); }
+[data-persona="trade"] .card { display: grid; grid-template-columns: 3.2rem 1fr; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; }
+[data-persona="trade"] .poster { align-items: start; justify-content: center; padding: 1rem .25rem; background: #e5ecf0; border: 0; color: var(--lens); }
+[data-persona="trade"] .poster svg { display: none; }
+[data-persona="trade"] .figure-no b { font: 700 1.15rem/1.4 var(--mono); }
+[data-persona="trade"] .card-body { display: grid; grid-template-columns: 1fr 1.6fr auto; grid-template-areas: "format decision link" "title decision link" "credit prompt link"; gap: .25rem 1.1rem; align-content: start; }
+[data-persona="trade"] .card .eyebrow { grid-area: format; }
+[data-persona="trade"] .card h3 { grid-area: title; font-size: 1.22rem; line-height: 1.2; margin: 0; }
+[data-persona="trade"] .card .credit { grid-area: credit; }
+[data-persona="trade"] .decision { grid-area: decision; margin: 0; }
+[data-persona="trade"] .card details { grid-area: prompt; border: 0; }
+[data-persona="trade"] .card summary { padding-block: .35rem; }
+[data-persona="trade"] .game-link { grid-area: link; border: 0; align-self: start; gap: .6rem; padding: 0; }
+@media (max-width: 48rem) {
+  .quest-hero, .dispatch-spread, .abstract, .decision-sheet, .field-notes, .memo { grid-template-columns: 1fr; }
+  .world-map { width: min(100% - .5rem, 30rem); }
+  .memo .sharing-note { grid-column: 1; }
+  [data-persona="trade"] .card-body { grid-template-columns: 1fr auto; grid-template-areas: "format link" "title link" "credit credit" "decision decision" "prompt prompt"; }
+  [data-persona="trade"] .decision { margin-top: .45rem; }
+}
+@media (max-width: 36rem) {
+  .checkpoints, .protocol ol, [data-persona="ngo"] .shelf, [data-persona="academic"] .shelf { grid-template-columns: 1fr; }
+  .protocol li { padding: .55rem 0; }
+  .protocol li + li { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); }
+  .intake-slip dl, .memo dl { display: block; }
+  .intake-slip dd, .memo dd { border: 0; padding-top: 0; }
+  [data-persona="trade"] .card-body { display: flex; gap: .35rem; padding: .8rem; }
+  [data-persona="trade"] .game-link { align-self: stretch; }
+}

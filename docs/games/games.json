@@ -1,0 +1,112 @@
+[
+  {
+    "id": "heads-of-supply",
+    "title": "Heads of Supply",
+    "creator": { "name": "Lola CF", "handle": "lolacranef" },
+    "url": "https://lolacranef.github.io/Global-Supply-Chain-Policy-Leadership-Game/",
+    "kind": "play",
+    "format": "Policy simulation",
+    "motif": "globe",
+    "decision": "Lead a country through a supply shock. Decide what to trade to keep goods moving, then see how the other leaders respond.",
+    "question": "Which promise was easiest for your country to make and hardest for its trading partners to keep?"
+  },
+  {
+    "id": "risk-high-tech",
+    "title": "RISK: High Tech",
+    "creator": { "name": "Nafisa Unjum", "handle": "nunjum" },
+    "url": "https://nunjum.github.io/draftgameprofilenu1/",
+    "kind": "play",
+    "format": "Supply Chain Edition / board game",
+    "motif": "die",
+    "decision": "Share a board that runs from a mine to a smartphone. Roll, buy a stop or bargain for a trade while the other players pursue goals you cannot see.",
+    "question": "Pick one stop on the board. Who earns a toll there, and who needs to pass through?"
+  },
+  {
+    "id": "red-flag",
+    "title": "RED FLAG: Port of Entry",
+    "creator": { "handle": "indiaclarke03-ops" },
+    "url": "https://indiaclarke03-ops.github.io/RedFlagPortOfEntry/",
+    "kind": "play",
+    "format": "Customs inspection",
+    "motif": "port",
+    "decision": "Read a ship's paperwork alongside its supply map. Approve the cargo, hold it or spend part of your shift checking for forced labour as the queue grows.",
+    "question": "What could an extra inspection tell you that a clean manifest could not?"
+  },
+  {
+    "id": "cascade",
+    "title": "CASCADE",
+    "creator": { "handle": "indiaclarke03-ops" },
+    "url": "https://indiaclarke03-ops.github.io/FinalClassIdeas/cascade/",
+    "kind": "play",
+    "format": "Team crisis game",
+    "motif": "network",
+    "decision": "Take one of six seats responding to a spreading AI outage. Vote on a shared response while each organization weighs what it can afford to lose.",
+    "question": "When the clock was short, whose reasons did the group not have time to hear?"
+  },
+  {
+    "id": "meridian-launch-year",
+    "title": "Meridian: The Launch Year",
+    "creator": { "name": "Isis", "handle": "isislcn" },
+    "url": "https://isislcn.github.io/meridian-launch-year/?v=5",
+    "kind": "play",
+    "format": "Role-based case study",
+    "motif": "calendar",
+    "decision": "Hold one job at a fictional tech company for four quarters. Decide how to handle a sourcing warning before launch, then open the research behind the case.",
+    "question": "Did seeing the effect on workers change how you read the launch scorecard?"
+  },
+  {
+    "id": "world-game",
+    "title": "World Game (working title)",
+    "creator": { "handle": "jmayes14" },
+    "url": "https://github.com/jmayes14/conquest-board-game",
+    "kind": "repository",
+    "format": "Strategy board game / source",
+    "motif": "board",
+    "decision": "Explore the Conquest board-game project: each leader gets a private objective and a line they would rather not cross. The repository includes local play instructions.",
+    "question": "What looks like a poor move until you know the other player's objective?"
+  },
+  {
+    "id": "meridian-assembly",
+    "title": "The Meridian Assembly",
+    "creator": { "name": "Yorke E. Rhodes III", "handle": "yorkerhodes3" },
+    "url": "https://yorkerhodes3.github.io/earth-titans/",
+    "kind": "play",
+    "format": "Lab companion / assembly simulation",
+    "motif": "assembly",
+    "decision": "Speak for a delegation, predict what will reach the port, then reveal all eight orders together. Compare what the floor promised with what residents receive.",
+    "question": "If the delegations keep their orders but the port changes its allocation rule, who gets served first?"
+  },
+  {
+    "id": "chain-of-custody",
+    "title": "Chain of Custody",
+    "creator": { "name": "Lola CF", "handle": "lolacranef" },
+    "url": "https://lolacranef.github.io/Ethical-Sourcing-Game-/",
+    "kind": "play",
+    "format": "Traceability card game",
+    "motif": "chain",
+    "decision": "Follow one cobalt route from mine to factory. Play from the transparency desk or a company seat and watch which links stay visible after each quarter.",
+    "question": "Where did you lose sight of the cargo, and who still had the information you needed?"
+  },
+  {
+    "id": "chokepoint",
+    "title": "CHOKEPOINT",
+    "creator": { "handle": "bkrashi" },
+    "url": "https://bkrashi.github.io/chokepoint/",
+    "kind": "play",
+    "format": "Reverse stress test",
+    "motif": "chip",
+    "decision": "Start with a chip that cannot ship. Play disruption cards to find the weak link, spend a limited budget on a fix, then replay the same events.",
+    "question": "Did your fix keep the line running, or did the delay just move to the next supplier?"
+  },
+  {
+    "id": "the-opacity",
+    "title": "The Opacity",
+    "creator": { "handle": "bkrashi" },
+    "url": "https://bkrashi.github.io/the-opacity-ethical-sourcing-game/?class",
+    "kind": "play",
+    "format": "Sourcing investigation / class mode",
+    "motif": "lens",
+    "decision": "Spend days from a shrinking review window to investigate a battery supplier. Decide whether to clear the supplier, seek a fix or cut the relationship.",
+    "question": "What evidence would justify keeping a supplier and helping it change, rather than walking away?"
+  }
+]

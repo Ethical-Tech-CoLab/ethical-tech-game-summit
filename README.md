@@ -1,4 +1,35 @@
-# Ethical Tech Game Summit | Cutting Room
+# Ethical Tech Game Summit
+
+## Games in Ethical Tech: the cohort showcase
+
+[Open the game shelf](https://ethical-tech-colab.github.io/ethical-tech-game-summit/games/) for the **Uncommon Room first look on Monday, 14 December 2026**. Nine cards lead to playable games; *World Game* leads to its source and local play instructions. The shelf includes the lab companion, *The Meridian Assembly*. Each card credits the public project account, using its public display name when available, and offers a question for the table after a turn.
+
+**Preview for the event:** `Start-Process '.\docs\games\index.html'`. The shelf, credits, illustrations, fonts and four audience pages work locally without a server or Wi-Fi. Game and repository launches open a new tab, leaving the shelf or decision brief in place; following those links requires connectivity. There is no classroom footage, audio or transcript on the showcase.
+
+### One shelf, four ways in
+
+Use the neutral [Open Table edition](https://ethical-tech-colab.github.io/ethical-tech-game-summit/games/) on the event slide. For a guided entry, share the URL for that audience instead:
+
+| Audience | Standalone landing page | Share path |
+| --- | --- | --- |
+| Child curious about geopolitics | [Map Quest](./docs/games/map-quest/index.html) · An arcade world map, a first quest and a three-stop co-pilot log. | [games/?persona=child](https://ethical-tech-colab.github.io/ethical-tech-game-summit/games/?persona=child) |
+| NGO or civil society | [Witness Desk](./docs/games/witness-desk/index.html) · A field dispatch, a shipment intake slip and questions about whose evidence is missing. | [games/?persona=ngo](https://ethical-tech-colab.github.io/ethical-tech-game-summit/games/?persona=ngo) |
+| Academic or educator | [Model Lab](./docs/games/model-lab/index.html) · A seminar paper with an abstract and a protocol for comparing predictions, observations and case evidence. | [games/?persona=academic](https://ethical-tech-colab.github.io/ethical-tech-game-summit/games/?persona=academic) |
+| Corporate trade practitioner | [Risk Exchange](./docs/games/risk-exchange/index.html) · A practitioner briefing, a decision memo and a compact exercise register. | [games/?persona=trade](https://ethical-tech-colab.github.io/ethical-tech-game-summit/games/?persona=trade) |
+
+These are invitations, not age ratings or filters: every edition retains every creator and game. The bare `games/` route is still **Open Table**. With JavaScript, a `?persona=` link opens the full edition and keeps other query parameters and card bookmarks; `all` or an unrecognized value opens Open Table. The audience selector and named paths (`games/map-quest/`, `games/witness-desk/`, `games/model-lab/`, `games/risk-exchange/`) also work without JavaScript on a static host. From disk, use the linked HTML files above.
+
+Longer-term `.games` candidates are `ethicaltech.games` (lab-led) and `decisionarcade.games` (event-led). These domains are **proposals**; availability has not been checked. Any future short name should redirect to the Summit rather than fork the catalog.
+
+### Add a game and prepare a handoff
+
+1. Append a record to [games.json](./docs/games/games.json). Give it a unique `id`, `title`, `creator.handle` (and verified `creator.name` if available), the exact `url` including any query, `kind` (`play` or `repository`), `format`, a concrete player `decision` and a debrief `question`. `motif` is optional; omit it for the default globe. Keep the public handle rather than guessing a student's name.
+2. Run `npm run showcase:build` with Node 20+, then `node --test .\test\showcase.test.mjs`. The [builder](./tools/showcase.mjs) combines the [shared frame](./tools/showcase.html), [edition layouts](./tools/showcase/) and one inventory to generate all five pages. Keep the rebuilt pages with the inventory change; no npm dependencies or live API calls are needed.
+3. GitHub Pages publishes **only [docs](./docs/)** from `main`. Review that directory as public material before pushing changes. The Summit root forwards to `games/`; the repository, recordings and Cutting Room deliveries are not part of the site.
+
+The showcase follows the [CoLab design system](https://ethical-tech-colab.github.io/website/design-system.html): plum ground, lime emphasis, Bebas Neue display type and Space Mono labels. Its diagrams are original shelf artwork, not game screenshots. The small masthead [mark](./docs/games/etc-logo.png) is the existing [CoLab asset](./assets/etc-logo.png); the local font subsets and their [license notices](./docs/games/fonts/) come from the [pinned lab site](https://github.com/Ethical-Tech-CoLab/website/tree/a8ea592518cf24beb25ce9ca29d969ec764fb16d/public/fonts).
+
+## Cutting Room
 
 **[Download the approved full feature from the v0.4.0 GitHub Release](https://github.com/Ethical-Tech-CoLab/ethical-tech-game-summit/releases/tag/v0.4.0)** (repository access required). The 1:34:25 MP4 exceeds GitHub's 2 GiB limit per asset. Download both parts; the release notes give reassembly instructions and the SHA-256 of the original master. The parts are not two separate films.
 
@@ -122,4 +153,4 @@ Seek or enter source seconds, **Add cut at playhead**, set the bounds and label,
 | CoLab [startup guide](https://github.com/Ethical-Tech-CoLab/project-startup-guide/tree/bebbb08d23ee22c6bf7099a165024c955cb7156b) | Start with the [concept and sign-off](./CONCEPT-IDEA.md). The working desk is a reviewable proof. No concept approval, production approval, or permission to publish has been inferred. |
 | CoLab website [official ETC logo](https://github.com/Ethical-Tech-CoLab/website/blob/a8ea592518cf24beb25ce9ca29d969ec764fb16d/public/etc-logo.png) | The exact [128 px mark](./assets/etc-logo.png), used for the requested camera-tile cover, not redrawn or applied as a full-screen watermark. The mark remains its owner's; this use does not relicense it. |
 
-Originals, review downloads and local deliveries are ignored by Git. There is no deployment step.
+Originals, review downloads and local deliveries are ignored by Git. The Cutting Room is not deployed.
