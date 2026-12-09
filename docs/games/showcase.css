@@ -83,6 +83,14 @@ h1 em { font-style: normal; color: var(--lime); }
 .lens-options a { display: inline-flex; align-items: center; min-height: 2.55rem; padding: .35rem .7rem; border: 1px solid #6b547e; border-radius: 2rem; text-decoration: none; font: .8rem/1.35 var(--mono); }
 .lens-options a[aria-current] { border-color: var(--lens); color: var(--ground); background: var(--lens); font-weight: 700; }
 .lens-options a:hover { border-color: var(--lens); }
+.share-cards { border-top: 1px solid var(--line); padding-block: .8rem; }
+.share-cards summary { width: fit-content; padding: .45rem 0; cursor: pointer; color: var(--lime); font: 700 .9rem/1.5 var(--mono); }
+.share-cards ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; margin: 0 0 1rem; padding: 0; }
+.share-cards li { background: var(--surface); border: 1px solid var(--line); padding: .7rem; }
+.share-cards img { display: block; width: 100%; height: auto; }
+.share-cards li div { margin-block: .6rem; }
+.share-cards li span { color: var(--muted); font: .8rem var(--mono); }
+.share-cards li a { display: inline-block; margin-right: .9rem; padding-block: .4rem; }
 .spotlight { overflow: hidden; background: var(--card); border: 1px solid #62477c; border-radius: .4rem; }
 .figure { background-color: #241a35; background-image: radial-gradient(#72559488 .8px, transparent .9px); background-size: 13px 13px; border-bottom: 1px solid var(--line); }
 .figure-label { display: flex; justify-content: space-between; padding: .8rem 1rem 0; font-size: .68rem; color: #cbbde1; }

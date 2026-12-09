@@ -11,6 +11,7 @@
     "master": "node tools/master.mjs",
     "feature": "node tools/feature.mjs",
     "showcase:build": "node tools/showcase.mjs",
+    "showcase:previews": "node tools/showcase.mjs --previews",
     "test": "node --test"
   }
 }

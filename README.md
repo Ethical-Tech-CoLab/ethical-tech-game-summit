@@ -8,16 +8,16 @@
 
 ### One shelf, four ways in
 
-Use the neutral [Open Table edition](https://ethical-tech-colab.github.io/ethical-tech-game-summit/games/) on the event slide. For a guided entry, share the URL for that audience instead:
+Use the neutral [Open Table edition](https://ethical-tech-colab.github.io/ethical-tech-game-summit/games/) on the event slide. For social posts, use the directory URL for the audience. **Share a persona preview** on the showcase homepage offers these links and four downloadable 1200 × 630 PNGs.
 
 | Audience | Standalone landing page | Share path |
 | --- | --- | --- |
-| Child curious about geopolitics | [Map Quest](./docs/games/map-quest/index.html) · An arcade world map, a first quest and a three-stop co-pilot log. | [games/?persona=child](https://ethical-tech-colab.github.io/ethical-tech-game-summit/games/?persona=child) |
-| NGO or civil society | [Witness Desk](./docs/games/witness-desk/index.html) · A field dispatch, a shipment intake slip and questions about whose evidence is missing. | [games/?persona=ngo](https://ethical-tech-colab.github.io/ethical-tech-game-summit/games/?persona=ngo) |
-| Academic or educator | [Model Lab](./docs/games/model-lab/index.html) · A seminar paper with an abstract and a protocol for comparing predictions, observations and case evidence. | [games/?persona=academic](https://ethical-tech-colab.github.io/ethical-tech-game-summit/games/?persona=academic) |
-| Corporate trade practitioner | [Risk Exchange](./docs/games/risk-exchange/index.html) · A practitioner briefing, a decision memo and a compact exercise register. | [games/?persona=trade](https://ethical-tech-colab.github.io/ethical-tech-game-summit/games/?persona=trade) |
+| Child curious about geopolitics | [Map Quest](./docs/games/map-quest/index.html) · An arcade world map, a first quest and a three-stop co-pilot log. | [games/map-quest/](https://ethical-tech-colab.github.io/ethical-tech-game-summit/games/map-quest/) |
+| NGO or civil society | [Witness Desk](./docs/games/witness-desk/index.html) · A field dispatch, a shipment intake slip and questions about whose evidence is missing. | [games/witness-desk/](https://ethical-tech-colab.github.io/ethical-tech-game-summit/games/witness-desk/) |
+| Academic or educator | [Model Lab](./docs/games/model-lab/index.html) · A seminar paper with an abstract and a protocol for comparing predictions, observations and case evidence. | [games/model-lab/](https://ethical-tech-colab.github.io/ethical-tech-game-summit/games/model-lab/) |
+| Corporate trade practitioner | [Risk Exchange](./docs/games/risk-exchange/index.html) · A practitioner briefing, a decision memo and a compact exercise register. | [games/risk-exchange/](https://ethical-tech-colab.github.io/ethical-tech-game-summit/games/risk-exchange/) |
 
-These are invitations, not age ratings or filters: every edition retains every creator and game. The bare `games/` route is still **Open Table**. With JavaScript, a `?persona=` link opens the full edition and keeps other query parameters and card bookmarks; `all` or an unrecognized value opens Open Table. The audience selector and named paths (`games/map-quest/`, `games/witness-desk/`, `games/model-lab/`, `games/risk-exchange/`) also work without JavaScript on a static host. From disk, use the linked HTML files above.
+These are invitations, not age ratings or filters: every edition retains every creator and game. Existing `games/?persona=child`, `ngo`, `academic` and `trade` links still route visitors with JavaScript and keep other query parameters and card bookmarks. GitHub Pages serves the same initial HTML for every query on `games/`, so a crawler that does not run JavaScript sees the **Open Table** card there. The standalone directory URLs above have their own Open Graph and X/Twitter large-image metadata in the HTML itself, with no redirect or script required. The Summit root also has the neutral preview. From disk, use the linked HTML files above.
 
 Longer-term `.games` candidates are `ethicaltech.games` (lab-led) and `decisionarcade.games` (event-led). These domains are **proposals**; availability has not been checked. Any future short name should redirect to the Summit rather than fork the catalog.
 
@@ -26,6 +26,14 @@ Longer-term `.games` candidates are `ethicaltech.games` (lab-led) and `decisiona
 1. Append a record to [games.json](./docs/games/games.json). Give it a unique `id`, `title`, `creator.handle` (and verified `creator.name` if available), the exact `url` including any query, `kind` (`play` or `repository`), `format`, a concrete player `decision` and a debrief `question`. `motif` is optional; omit it for the default globe. Keep the public handle rather than guessing a student's name.
 2. Run `npm run showcase:build` with Node 20+, then `node --test .\test\showcase.test.mjs`. The [builder](./tools/showcase.mjs) combines the [shared frame](./tools/showcase.html), [edition layouts](./tools/showcase/) and one inventory to generate all five pages. Keep the rebuilt pages with the inventory change; no npm dependencies or live API calls are needed.
 3. GitHub Pages publishes **only [docs](./docs/)** from `main`. Review that directory as public material before pushing changes. The Summit root forwards to `games/`; the repository, recordings and Cutting Room deliveries are not part of the site.
+
+When a landing-page hero, featured creator, or brand treatment changes, rebuild the [social images](./docs/games/social/) from the actual homepages. Pass the path to an installed Chrome executable (or `chrome` if on PATH):
+
+```powershell
+npm run showcase:previews -- 'C:\Program Files\Google\Chrome\Application\chrome.exe'
+```
+
+This also builds the HTML. The [capture stylesheet](./tools/showcase/social-preview.css) reframes the masthead and first game only in temporary local documents; it does not change the live landing pages. Review all five PNGs, then keep them with the updated pages. Normal HTML builds and serving the site do not require a browser.
 
 The showcase follows the [CoLab design system](https://ethical-tech-colab.github.io/website/design-system.html): plum ground, lime emphasis, Bebas Neue display type and Space Mono labels. Its diagrams are original shelf artwork, not game screenshots. The small masthead [mark](./docs/games/etc-logo.png) is the existing [CoLab asset](./assets/etc-logo.png); the local font subsets and their [license notices](./docs/games/fonts/) come from the [pinned lab site](https://github.com/Ethical-Tech-CoLab/website/tree/a8ea592518cf24beb25ce9ca29d969ec764fb16d/public/fonts).
 
