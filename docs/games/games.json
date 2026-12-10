@@ -119,5 +119,16 @@
     "motif": "board",
     "decision": "Pass one screen around a map of 197 countries. Start in the country you are dealt and choose how far to pursue your leader's secret objective without crossing a red line.",
     "question": "Which move would you change if the other leaders could see your objective?"
+  },
+  {
+    "id": "due-diligence-dash",
+    "title": "Due Diligence Dash",
+    "creator": { "name": "Isis", "handle": "isislcn" },
+    "url": "https://isislcn.github.io/due-diligence-dash/?v=2",
+    "kind": "play",
+    "format": "Ethical sourcing / arcade game",
+    "motif": "lens",
+    "decision": "Trace a cocoa shipment from farm to border. Check simulated satellite images, sensor readings and audit photos, then decide whether to release the goods or hold them.",
+    "question": "If a tracker went silent, what else would you check before treating that gap as evidence against the producer?"
   }
 ]
