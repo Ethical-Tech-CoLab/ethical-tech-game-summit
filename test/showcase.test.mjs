@@ -102,8 +102,10 @@ test('adding a game needs only inventory data, including a handle-only credit an
     ...games[0], id: 'new-project', title: 'Port & Town', motif: undefined,
     url: 'https://example.org/game/?class&v=2', creator: { handle: 'new-maker' }
   };
-  const page = renderShowcase([...games, extra]);
-  assert.ok(page.includes(`Browse ${games.length + 1} games`));
+  const playable = [...games.filter(g => g.kind === 'play'), extra];
+  const page = renderShowcase(playable);
+  assert.ok(page.includes(`Browse ${playable.length} game cards`));
+  assert.ok(page.includes(`<span class="count">${playable.length} playable links</span>`));
   const card = page.slice(page.indexOf('id="game-new-project"'), page.lastIndexOf('</article>'));
   assert.match(card, /Port &amp; Town/);
   assert.match(card, /href="https:\/\/github\.com\/new-maker">@new-maker<\/a>/);

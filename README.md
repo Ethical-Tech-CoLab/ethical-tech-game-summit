@@ -2,9 +2,9 @@
 
 ## Games in Ethical Tech: the cohort showcase
 
-[Open the game shelf](https://ethical-tech-colab.github.io/ethical-tech-game-summit/games/) for the **Uncommon Room first look on Monday, 14 December 2026**. Nine cards lead to playable games; *World Game* leads to its source and local play instructions. The shelf includes the lab companion, *The Meridian Assembly*. Each card credits the public project account, using its public display name when available, and offers a question for the table after a turn.
+[Open the game shelf](https://ethical-tech-colab.github.io/ethical-tech-game-summit/games/) for the **Uncommon Room first look on Monday, 14 December 2026**. All five views include playable cards for [Silicon Summit](https://xz3355.github.io/silicon-summit/) and [World Game — prototype](https://jmayes14.github.io/conquest-board-game/). The shelf includes the lab companion, *The Meridian Assembly*. Each card credits the public project account, using its public display name when available, and offers a question for the table after a turn.
 
-**Preview for the event:** `Start-Process '.\docs\games\index.html'`. The shelf, credits, illustrations, fonts and four audience pages work locally without a server or Wi-Fi. Game and repository launches open a new tab, leaving the shelf or decision brief in place; following those links requires connectivity. There is no classroom footage, audio or transcript on the showcase.
+**Preview for the event:** `Start-Process '.\docs\games\index.html'`. The shelf, credits, illustrations, fonts and four audience pages work locally without a server or Wi-Fi. Games open in a new tab, leaving the shelf or decision brief in place; following those links requires connectivity. There is no classroom footage, audio or transcript on the showcase.
 
 ### One shelf, four ways in
 

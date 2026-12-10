@@ -33,7 +33,7 @@ const editions = [
     color: '#41335c', guide: 'Seminar protocol', figure: 'EX.', shelf: 'Teaching collection', launch: 'Open the simulation',
     imageAlt: 'Model Lab: a seminar cover asks when a game result counts as evidence, featuring Meridian: The Launch Year.',
     description: 'Use the Model Lab seminar to distinguish a simulation result from a claim supported by case evidence.',
-    intro: 'A catalog of playable models and a source project. Select a second game to compare how its designer represents the same stakeholder, incentive or constraint.'
+    intro: 'Select a second game to compare how its designer represents the same stakeholder, incentive or constraint.'
   },
   {
     id: 'trade', slug: 'risk-exchange', label: 'Trade practitioner', theme: 'Risk Exchange', first: 'chokepoint',
@@ -151,7 +151,10 @@ export function renderShowcase(games, persona = 'all') {
     return `<a href="${url}" data-lens="${e.id}"${e === edition ? ' aria-current="page"' : ''}>${html(e.label)}</a>`;
   });
   const nav = `<nav class="lens-nav" aria-labelledby="lens-label"><p class="eyebrow" id="lens-label">Choose your lens</p><div class="lens-options">${links.join('\n')}</div></nav>`;
-  const formats = `${playable} playable ${playable === 1 ? 'link' : 'links'} / ${repos} ${repos === 1 ? 'repository' : 'repositories'}`;
+  const formats = [
+    playable ? `${playable} playable ${playable === 1 ? 'link' : 'links'}` : '',
+    repos ? `${repos} ${repos === 1 ? 'repository' : 'repositories'}` : ''
+  ].filter(Boolean).join(' / ');
   const collection = `<section id="collection" aria-labelledby="shelf-title" class="collection">
     <p class="eyebrow section-number">01 / Cohort collection</p>
     <div class="section-heading"><h2 id="shelf-title">${edition.shelf}</h2><span class="count">${formats}</span></div>
